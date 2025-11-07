@@ -1,0 +1,60 @@
+*{
+    background-color: gray;
+}
+#frstdiv{
+    height: 200px;
+    width: 400px;
+    background-color: lime;
+    color: blue;
+    padding: 10px;
+    border: 2px solid black;
+}
+h4{
+    background-color: transparent;
+}
+#frstdiv:hover{
+    height: 350px;
+    width: 450px;
+    background-color: whitesmoke;
+    color: darkmagenta;
+    border: 5px dotted red;
+}
+input{
+    background-color: white;
+    border: 2px solid blue;
+}
+input{
+    background-color: white;
+    border: 2px solid darkred;
+}
+input:focus{
+    background-color: yellow;
+    border: 2px solid black;
+    color: black;
+}
+button{
+    background-color:blue;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10%;
+    color: aliceblue;
+}
+button:active[type="submit"]{
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 30%;
+    border: 3px solid darkblue;
+}
+button[type="reset"]{
+    background-color: red;
+    color: white;
+    border: 3px solid black;
+    border-radius: 15%;
+    padding: 10px;
+}
+button:active{
+    background-color: aqua;
+    color: black;
+    border-radius: 35%;
+    border: 2px dotted;
+}
