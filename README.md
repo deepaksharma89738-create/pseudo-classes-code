@@ -1,1 +1,4 @@
-# pseudo-classes-code
+# pseudo-class-code with use of css..
+
+
+ 
